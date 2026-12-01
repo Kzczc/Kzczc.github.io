@@ -91,6 +91,8 @@ export default function FigureLightbox({
   const reducedMotion = useReducedMotion();
   const [zoomed, setZoomed] = useState(false);
   const [dragging, setDragging] = useState(false);
+  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
+  const [attempt, setAttempt] = useState(0);
   const x = useMotionValue(0);
   const y = useMotionValue(0);
   const scale = useMotionValue(1);
@@ -569,15 +571,49 @@ export default function FigureLightbox({
           aria-label={zoomed ? "Fit figure to screen" : "Zoom in"}
         >
           <Image
+            key={attempt}
             src={src}
             alt={title}
             fill
             sizes="100vw"
             unoptimized
             draggable={false}
-            onLoad={measure}
+            loading="eager"
+            fetchPriority="high"
+            onLoad={() => {
+              setStatus("ready");
+              measure();
+            }}
+            onError={() => setStatus("error")}
           />
         </motion.button>
+        {status !== "ready" && (
+          <motion.div
+            className="figure-lightbox-status"
+            role="status"
+            style={{ opacity: chromeOpacity }}
+          >
+            {status === "loading" ? (
+              <>
+                <span className="figure-lightbox-spinner" aria-hidden="true" />
+                Loading figure…
+              </>
+            ) : (
+              <>
+                Couldn&apos;t load this figure.
+                <button
+                  type="button"
+                  onClick={() => {
+                    setStatus("loading");
+                    setAttempt((value) => value + 1);
+                  }}
+                >
+                  Try again
+                </button>
+              </>
+            )}
+          </motion.div>
+        )}
       </div>
       <motion.div
         aria-hidden="true"

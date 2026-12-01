@@ -12,6 +12,11 @@ const nextConfig: NextConfig = {
         source: "/images/companion/:file*",
         headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }],
       },
+      /* 论文配图会更新：先用缓存显示、后台再校验，替换后访客刷新一次即可看到新图 */
+      {
+        source: "/images/:file([^/]+\\.(?:webp|png|jpe?g))",
+        headers: [{ key: "Cache-Control", value: "public, max-age=0, stale-while-revalidate=604800" }],
+      },
     ];
   },
 };

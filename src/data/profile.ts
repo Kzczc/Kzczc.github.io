@@ -126,6 +126,15 @@ export const socialLinks = [
  */
 export const recentUpdates = [
   {
+    date: "Dec 2026",
+    type: "PUBLICATION" as const,
+    hex: "0x000F",
+    status: "under_review",
+    venue: "ARR Oct 2026",
+    title: "Our two first-author papers, PackRank and What's in the Water, received all positive reviews",
+    linkIcons: [] as { type: string; url: string }[],
+  },
+  {
     date: "Nov 2026",
     type: "PUBLICATION" as const,
     hex: "0x000E",
@@ -547,7 +556,7 @@ export const selectedPublications = [
     title: "What's in the Water: Auditing Faults in LLM Social Simulations",
     authors: "Yuhe Wu, Guangyu Wang, Rui Qian, Zonghao Ying, Jiaxin Liu, Wei Wu, Tian Chen, Jia Yee Tan, Kaching Yang, Yujie Chen, Guang Zhang†",
     badges: ["First Author"],
-    extraBadges: [] as string[],
+    extraBadges: ["All Positive Reviews"] as string[],
     status: "Under Review",
     statusColor: "blue" as const,
     thumbnail: "/images/headwater.webp",
@@ -579,7 +588,7 @@ export const selectedPublications = [
     title: "PackRank: Learning Concise Reasoning Rerankers from Packed Queries",
     authors: "Yuhe Wu, Rui Qian, Zonghao Ying, Jiaxin Liu, Jiatong Zhang, Yanzhen Chen, Guang Zhang",
     badges: ["First Author"],
-    extraBadges: [] as string[],
+    extraBadges: ["All Positive Reviews"] as string[],
     status: "Under Review",
     statusColor: "blue" as const,
     thumbnail: "/images/packrank.webp",

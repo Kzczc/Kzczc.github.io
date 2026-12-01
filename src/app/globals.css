@@ -607,6 +607,23 @@ button:focus-visible, a:focus-visible {
   touch-action: none; user-select: none;
 }
 .figure-lightbox-image img { object-fit: contain; border-radius: inherit; pointer-events: none; }
+.figure-lightbox-status {
+  position: absolute; left: 50%; top: 50%; translate: -50% -50%;
+  display: inline-flex; align-items: center; gap: 10px; white-space: nowrap;
+  padding: 10px 16px; border-radius: 999px; border: 1px solid #ffffff1a;
+  background: #101923d9; color: #dbe4f0; font-size: 12.5px; line-height: 1.6;
+}
+.figure-lightbox-status button {
+  padding: 2px 10px; border-radius: 999px; border: 1px solid #67e8f947;
+  color: #67e8f9; background: #67e8f912; cursor: pointer; font-size: 12px;
+}
+.figure-lightbox-spinner {
+  width: 15px; height: 15px; flex-shrink: 0; border-radius: 999px;
+  border: 2px solid #67e8f933; border-top-color: #67e8f9;
+  animation: figure-lightbox-spin .8s linear infinite;
+}
+@keyframes figure-lightbox-spin { to { rotate: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .figure-lightbox-spinner { animation: none; } }
 .figure-lightbox-image[data-zoomed="true"] { cursor: grab; }
 .figure-lightbox-image[data-dragging="true"] { cursor: grabbing; }
 .figure-lightbox-hint {
