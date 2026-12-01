@@ -85,7 +85,7 @@ export const mascots = [
 /** Brief Introduction */
 export const briefIntro = `I am a **Ph.D. student** in Fintech at the **Hong Kong University of Science and Technology (Guangzhou)**, supervised by [**Prof. Guang Zhang**](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHANG-Guang/guangzhang) and co-supervised by [**Prof. Siguang Li**](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/LI-Siguang/siguangli). I received my B.S. in Economic Statistics from Dongbei University of Finance and Economics (DUFE), where I was supervised by [**Prof. Zhuang Liu**](https://sft.dufe.edu.cn/content_26950.html) and [**Prof. Qiang Xu**](https://www.dufe.edu.cn/yxsz/tjxy/).
 
-My research focuses on **LLM capabilities**, spanning **LLM evaluation**, **LLM post-training**, and **generative agents**. I have published papers at venues including **ACL 2026**, **EMNLP 2026**, **KDD 2025**, and **Annals of Operations Research**, with additional manuscripts under review at **ICLR 2027**, **WWW 2027**, **AAAI 2027**, **ACL 2027**, **CVPR 2027**, and **Management Information Systems Quarterly**. I also serve as a reviewer for leading venues such as **ACL**, **KDD**, **NeurIPS**, **AAAI**, **ICLR**, **WWW**, and **CVPR**.`;
+My research focuses on **LLM capabilities**, spanning **LLM evaluation**, **LLM post-training**, and **generative agents**. I have published papers at venues including **ACL 2026**, **EMNLP 2026**, **KDD 2025**, and **Annals of Operations Research**, with additional manuscripts under review at **ICLR 2027**, **WWW 2027**, **ACL 2027**, **CVPR 2027**, and **Management Information Systems Quarterly**. I also serve as a reviewer for leading venues such as **ACL**, **KDD**, **NeurIPS**, **AAAI**, **ICLR**, **WWW**, and **CVPR**.`;
 
 /** 导航链接 */
 export const navLinks = [
@@ -534,15 +534,15 @@ export const selectedPublications = [
 {
     id: "aaai-cor2",
     theme: "post-training" as const,
-    venue: "AAAI 2027",
+    venue: "KDD 2027",
     venueType: "conference" as const,
     rating: "CCF A, CORE A*",
     title: "Spend Reasoning Where It Counts: Concise LLM Operations Research Modeling",
     authors: "Yuhe Wu, Guangyu Wang, Jiatong Zhang, Rui Qian, Linmingxuan Li, Mingda Li, Yujie Chen, Jiaxin Liu, Xu Zihan, Shanding Han, Zixuan Yuan, Guang Zhang†",
     badges: ["First Author"],
-    extraBadges: ["Advanced to Phase 2"] as string[],
-    status: "Under Review",
-    statusColor: "blue" as const,
+    extraBadges: [] as string[],
+    status: "Target",
+    statusColor: "purple" as const,
     thumbnail: "/images/cor2-complete.webp",
     links: {} as { paper?: string; code?: string; project?: string; poster?: string; website?: string },
     abstract: "Post-training for operations-research modeling should be precisely steerable when the supervision is imperfect. **COR²** shapes the reward around the structure of the optimization model rather than its outcome, so the model becomes more capable without becoming less reliable.",

@@ -48,6 +48,7 @@ const statusColors: Record<string, { text: string; bg: string }> = {
   blue:   { text: "var(--status-blue)", bg: "#2563eb15" },
   orange: { text: "#ea580c", bg: "#ea580c15" },
   gray:   { text: "#64748b", bg: "#64748b15" },
+  purple: { text: "var(--violet-text)", bg: "#8b5cf615" },
 };
 
 const SELECTED_MANUSCRIPT_IDS = [

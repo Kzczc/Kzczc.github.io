@@ -1162,8 +1162,13 @@ export default function Companion() {
         );
       }
       const title = paper.title.split(":")[0];
+      const stage = paper.status.startsWith("Under Review")
+        ? "这项工作还在投稿评审中"
+        : paper.status === "Target"
+          ? `这项工作正在准备投稿 ${paper.venue}`
+          : "这项工作已接收";
       showBubble(
-        `这次抽到「${title}」📖 ${paper.status.startsWith("Under Review") ? "这项工作还在投稿评审中" : "这项工作已接收"}，点图片或摘要一起看看吧～`,
+        `这次抽到「${title}」📖 ${stage}，点图片或摘要一起看看吧～`,
         "user",
         "point",
       );
