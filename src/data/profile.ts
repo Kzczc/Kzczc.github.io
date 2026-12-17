@@ -85,7 +85,7 @@ export const mascots = [
 /** Brief Introduction */
 export const briefIntro = `I am a **Ph.D. student** in Fintech at the **Hong Kong University of Science and Technology (Guangzhou)**, supervised by [**Prof. Guang Zhang**](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/ZHANG-Guang/guangzhang) and co-supervised by [**Prof. Siguang Li**](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/LI-Siguang/siguangli). I received my B.S. in Economic Statistics from Dongbei University of Finance and Economics (DUFE), where I was supervised by [**Prof. Zhuang Liu**](https://sft.dufe.edu.cn/content_26950.html) and [**Prof. Qiang Xu**](https://www.dufe.edu.cn/yxsz/tjxy/).
 
-My research focuses on **LLM capabilities**, spanning **LLM evaluation**, **LLM post-training**, and **generative agents**. I have published papers at venues including **ACL 2026**, **EMNLP 2026**, **KDD 2025**, and **Annals of Operations Research**, with additional manuscripts under review at **ICLR 2027**, **WWW 2027**, **ACL 2027**, **CVPR 2027**, and **Management Information Systems Quarterly**. I also serve as a reviewer for leading venues such as **ACL**, **KDD**, **NeurIPS**, **AAAI**, **ICLR**, **WWW**, and **CVPR**.`;
+My research focuses on **LLM capabilities**, spanning **LLM evaluation**, **LLM post-training**, and **generative agents**. I have published papers at venues including **ICLR 2027**, **ACL 2026**, **EMNLP 2026**, **KDD 2025**, and **Annals of Operations Research**, with additional manuscripts under review at **WWW 2027**, **ACL 2027**, **CVPR 2027**, and **Management Information Systems Quarterly**. I also serve as a reviewer for leading venues such as **ACL**, **KDD**, **NeurIPS**, **AAAI**, **ICLR**, **WWW**, and **CVPR**.`;
 
 /** 导航链接 */
 export const navLinks = [
@@ -128,19 +128,10 @@ export const recentUpdates = [
   {
     date: "Dec 2026",
     type: "PUBLICATION" as const,
-    hex: "0x000F",
-    status: "under_review",
-    venue: "ARR Oct 2026",
-    title: "Our two first-author papers, PackRank and What's in the Water, received all positive reviews",
-    linkIcons: [] as { type: string; url: string }[],
-  },
-  {
-    date: "Nov 2026",
-    type: "PUBLICATION" as const,
-    hex: "0x000E",
-    status: "under_review",
+    hex: "0x0010",
+    status: "accepted",
     venue: "ICLR 2027",
-    title: "Self-Regression-Test, the ICLR 2027 project I led, received all positive reviews",
+    title: "Self-Regression-Test: Continuous Integration for Self-Evolving Agents That Rewrite Their Own Skills (as project leader)",
     linkIcons: [] as { type: string; url: string }[],
   },
   {
@@ -525,8 +516,8 @@ export const selectedPublications = [
     authors: "Xinjian Yi, Rui Qian, Xutao Mao, Yingbo Zhou, Boxue Yang, Junming Liu, Jiulin Cai, Zhisheng Chen, Jingyu Sun, Yu Li, Yuhe Wu‡",
     badges: ["Project Leader"],
     extraBadges: ["All Positive Reviews"] as string[],
-    status: "Under Review",
-    statusColor: "blue" as const,
+    status: "Accepted",
+    statusColor: "green" as const,
     thumbnail: "/images/iclr-srt.webp",
     links: {} as { paper?: string; code?: string; project?: string; poster?: string; website?: string },
     abstract: "Self-evolving agents rewrite reusable skills, and each rewrite can silently break behaviors other tasks still depend on. **Self-Regression-Test (SRT)** gives every skill a versioned suite of deterministic outcome, trace, and negative predicates synthesized from successful and failed trajectories. Candidate edits are committed, repaired, or rolled back according to predicate-level results. Across four evolution operators and three lifelong benchmarks, SRT raises retained accuracy by 8.3–11.4 points at a 0.8–1.5-point adaptation cost, with approximately 14% verifier overhead.",
