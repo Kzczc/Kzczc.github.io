@@ -515,7 +515,7 @@ export const selectedPublications = [
     title: "Self-Regression-Test: Continuous Integration for Self-Evolving Agents That Rewrite Their Own Skills",
     authors: "Xinjian Yi, Rui Qian, Xutao Mao, Yingbo Zhou, Boxue Yang, Junming Liu, Jiulin Cai, Zhisheng Chen, Jingyu Sun, Yu Li, Yuhe Wu‡",
     badges: ["Project Leader"],
-    extraBadges: ["All Positive Reviews"] as string[],
+    extraBadges: [] as string[],
     status: "Accepted",
     statusColor: "green" as const,
     thumbnail: "/images/iclr-srt.webp",
